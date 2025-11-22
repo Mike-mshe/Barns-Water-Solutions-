@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Barns Water Solutions Limited</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    
+    <header id="main-header">
+        <nav id="site-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="services.html">SERVICES</a></li>
+                <li><a href="gallery.html">GALLERY(Our Projects)</a></li>
+                <li><a href="contact.html" class="contact-link">CONTACT</a></li>
+            </ul>
+        </nav>
+        
+        <div class="hero-banner">
+            </div>
+    </header>
+
+    <section id="contact-info-form" class="contact-section-bg">
+        <div class="container contact-wrapper">
+            
+            <div class="contact-column contact-form-column">
+                <h2 class="section-title contact-page-title">Get in Touch</h2> 
+                <p style="margin-bottom: 30px; color: #333;">Fill out the form below for inquiries or a service quote. We'll get back to you promptly!</p>
+
+                <form action="submit_form.php" method="POST" class="contact-form">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject">
+
+                    <label for="message">Your Message / Project Details</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-column contact-details-column">
+                
+                <h3 class="side-heading"> Reach us </h3>
+                
+                <div class="info-block">
+                    <h4><span class="service-icon">☎</span> Phone (Click to WhatsApp)</h4>
+                    <p>Primary: <a href="https://wa.me/254711807554" target="_blank" class="whatsapp-link"> +254711807554 </a></p>
+                    <p>Office: +254 733361993</p>
+                </div>
+                
+                <div class="info-block">
+                    <h4><span class="service-icon">✉</span> Email</h4>
+                    <p>General Inquiries: barnswatersolutions@gmail.com</p>
+                </div>
+
+                <div class="info-block">
+                    <h4><span class="service-icon">⛌</span> Office Address</h4>
+                    <p>Barns Water Solutions HQ</p>
+                    <p>P.O. Box 7072, Eldoret, Kenya</p>
+                </div>
+                
+                <div class="info-block social-links-block">
+                    <h3 class="side-heading">Connect With Us</h3>
+                    <a href="https://www.facebook.com/share/1D5Whzgllb/" target="_blank" class="social-link facebook">
+                        <span class="service-icon">f</span> Follow us on Facebook
+                    </a>
+                    
+                    <div class="latest-posts">
+                        <p style="margin-top: 15px; font-style: italic; color: #555;">Latest Post: Check our recent Borehole project!</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <h3 class="side-heading">Find Our Office</h3>
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.814341999696!2d36.8173461147539!3d-1.2847526990610015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10738e4a9e57%3A0x6b44a478b0c8e0e!2sNairobi%2C%20Kenya!5e0!3m2!1sen!2ske!4v1636886400000!5m2!1sen!2ske" 
+                        width="100%" 
+                        height="300" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="main-footer">
+        <div class="footer-content-wrapper">
+            <div class="footer-left">
+                <p class="developer-name">Spence Developers</p>
+                <p class="developer-contact">0788344099</p>
+            </div>
+            <div class="footer-right">
+                <p class="copyright">Barns Water Solutions Limited &copy; 2025</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
